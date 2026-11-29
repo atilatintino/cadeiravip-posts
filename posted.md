@@ -41,3 +41,6 @@
 | 2026-11-28 | 08:00 | soc-41-fechar-o-dia | 3 habitos para fechar o dia |
 | 2026-11-28 | 12:00 | soc-42-assistente-vem-desligado | O assistente de IA ja vem ligado? |
 | 2026-11-28 | 18:00 | soc-43-teste-antes-de-ligar | Teste o assistente de IA antes de ligar |
+| 2026-11-29 | 08:00 | soc-44-segunda-feira | 3 dicas para comecar bem a segunda |
+| 2026-11-29 | 12:00 | soc-45-caixa-opcional | Preciso usar a caixa de conversas? |
+| 2026-11-29 | 18:00 | soc-46-do-link-ao-horario | Do link da bio ao horario marcado |

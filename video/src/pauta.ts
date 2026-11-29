@@ -397,4 +397,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-44-segunda-feira',
+    template: 'C',
+    props: {
+      title: '3 dicas para começar bem a segunda',
+      tips: ['Confira a agenda logo cedo', 'Responda as mensagens da manhã', 'Confira se o link na bio funciona'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-45-caixa-opcional',
+    template: 'D',
+    props: {
+      question: 'Preciso usar a caixa de conversas?',
+      answer: 'Não é obrigatória. O dono liga quando quiser.',
+      detail: 'A equipe responde sem pegar o celular.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-46-do-link-ao-horario',
+    template: 'A',
+    props: {
+      hook: 'Do link da bio ao horário marcado',
+      cardTitle: 'Link da barbearia',
+      rows: [{ text: 'Cliente abre o link da bio' }, { text: 'Escolhe um horário livre' }, { text: 'Informa nome e telefone' }],
+      badge: 'Sem app e sem conta',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];
