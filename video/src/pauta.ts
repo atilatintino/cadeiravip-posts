@@ -427,4 +427,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-47-pedir-indicacao',
+    template: 'C',
+    props: {
+      title: '3 jeitos de pedir indicação',
+      tips: ['Peça no fim do corte, com calma', 'Agradeça quem já indicou alguém', 'Deixe o link da barbearia à mão'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-48-horario-vago',
+    template: 'D',
+    props: {
+      question: 'O que fazer com horário vago?',
+      answer: 'Avise no Instagram e mande o link para quem pede horário.',
+      detail: 'O cliente marca sozinho, sem baixar app.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-49-whatsapp-na-agenda',
+    template: 'A',
+    props: {
+      hook: 'Marcou pelo WhatsApp, entrou na agenda',
+      cardTitle: 'Agenda da barbearia',
+      rows: [{ text: 'Cliente marca pelo WhatsApp' }, { text: 'O horário entra na agenda' }, { text: 'O site mostra a mesma agenda' }],
+      badge: 'Uma agenda só',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];

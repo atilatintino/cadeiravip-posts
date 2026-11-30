@@ -44,3 +44,6 @@
 | 2026-11-29 | 08:00 | soc-44-segunda-feira | 3 dicas para comecar bem a segunda |
 | 2026-11-29 | 12:00 | soc-45-caixa-opcional | Preciso usar a caixa de conversas? |
 | 2026-11-29 | 18:00 | soc-46-do-link-ao-horario | Do link da bio ao horario marcado |
+| 2026-11-30 | 08:00 | soc-47-pedir-indicacao | 3 jeitos de pedir indicacao |
+| 2026-11-30 | 12:00 | soc-48-horario-vago | O que fazer com horario vago? |
+| 2026-11-30 | 18:00 | soc-49-whatsapp-na-agenda | Marcou pelo WhatsApp, entrou na agenda |
