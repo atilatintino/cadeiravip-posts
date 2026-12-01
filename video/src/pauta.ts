@@ -457,4 +457,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-50-reputacao',
+    template: 'C',
+    props: {
+      title: '3 jeitos de cuidar da reputação',
+      tips: ['Capriche no acabamento final', 'Pergunte se o cliente gostou', 'Responda as mensagens com educação'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-51-limite-agendamentos',
+    template: 'D',
+    props: {
+      question: 'Tem limite de agendamentos?',
+      answer: 'Não. Barbeiros e agendamentos são ilimitados.',
+      detail: '{preço} por mês para a barbearia inteira.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-52-agenda-toma-o-dia',
+    template: 'A',
+    props: {
+      hook: 'A agenda toma o seu dia?',
+      cardTitle: 'Agenda da barbearia',
+      rows: [{ text: 'Marcar horário por mensagem' }, { text: 'Conferir conflito no caderno' }, { text: 'Avisar cancelamento um por um' }],
+      badge: 'Tudo no link da barbearia',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];

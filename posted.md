@@ -47,3 +47,6 @@
 | 2026-11-30 | 08:00 | soc-47-pedir-indicacao | 3 jeitos de pedir indicacao |
 | 2026-11-30 | 12:00 | soc-48-horario-vago | O que fazer com horario vago? |
 | 2026-11-30 | 18:00 | soc-49-whatsapp-na-agenda | Marcou pelo WhatsApp, entrou na agenda |
+| 2026-12-01 | 08:00 | soc-50-reputacao | 3 jeitos de cuidar da reputacao |
+| 2026-12-01 | 12:00 | soc-51-limite-agendamentos | Tem limite de agendamentos? |
+| 2026-12-01 | 18:00 | soc-52-agenda-toma-o-dia | A agenda toma o seu dia? |
