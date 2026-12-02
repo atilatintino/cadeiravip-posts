@@ -487,4 +487,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-53-fim-de-ano',
+    template: 'C',
+    props: {
+      title: '3 dicas para o movimento de fim de ano',
+      tips: ['Abra horários extras com antecedência', 'Avise os clientes pelo Instagram', 'Confirme os horários na véspera'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-54-cliente-sem-pratica',
+    template: 'D',
+    props: {
+      question: 'Cliente sem prática com celular marca?',
+      answer: 'Marca. Abre o link, informa nome e telefone e escolhe o horário.',
+      detail: 'Sem baixar app e sem criar conta.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-55-dia-corrido',
+    template: 'A',
+    props: {
+      hook: 'Dia corrido sem perder o controle',
+      cardTitle: 'Agenda da barbearia',
+      rows: [{ text: 'Cliente marca pelo link sozinho' }, { text: 'Sem dois clientes no mesmo horário' }, { text: 'Você bloqueia pausa em segundos' }],
+      badge: 'Tudo no link da barbearia',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];

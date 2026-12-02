@@ -50,3 +50,6 @@
 | 2026-12-01 | 08:00 | soc-50-reputacao | 3 jeitos de cuidar da reputacao |
 | 2026-12-01 | 12:00 | soc-51-limite-agendamentos | Tem limite de agendamentos? |
 | 2026-12-01 | 18:00 | soc-52-agenda-toma-o-dia | A agenda toma o seu dia? |
+| 2026-12-02 | 08:00 | soc-53-fim-de-ano | 3 dicas para o movimento de fim de ano |
+| 2026-12-02 | 12:00 | soc-54-cliente-sem-pratica | Cliente sem pratica com celular marca? |
+| 2026-12-02 | 18:00 | soc-55-dia-corrido | Dia corrido sem perder o controle |
