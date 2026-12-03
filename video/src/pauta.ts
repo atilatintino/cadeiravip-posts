@@ -517,4 +517,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-56-estoque',
+    template: 'C',
+    props: {
+      title: '3 jeitos de cuidar do estoque',
+      tips: ['Anote o que acabou na hora', 'Separe o que mais sai', 'Confira o estoque toda semana'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-57-desmarca-em-cima-da-hora',
+    template: 'D',
+    props: {
+      question: 'Cliente desmarca em cima da hora?',
+      answer: 'Deixe o cancelamento fácil: ele cancela pelo link e você é avisado.',
+      detail: 'Sem ligação e sem mensagem solta.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-58-barbearia-pequena',
+    template: 'A',
+    props: {
+      hook: 'Barbearia pequena, agenda organizada',
+      cardTitle: 'Agenda da barbearia',
+      rows: [{ text: 'Link próprio para a bio' }, { text: 'WhatsApp e site, mesma agenda' }, { text: 'Barbeiros ilimitados' }],
+      badge: 'Tudo no link da barbearia',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];

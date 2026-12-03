@@ -53,3 +53,6 @@
 | 2026-12-02 | 08:00 | soc-53-fim-de-ano | 3 dicas para o movimento de fim de ano |
 | 2026-12-02 | 12:00 | soc-54-cliente-sem-pratica | Cliente sem pratica com celular marca? |
 | 2026-12-02 | 18:00 | soc-55-dia-corrido | Dia corrido sem perder o controle |
+| 2026-12-03 | 08:00 | soc-56-estoque | 3 jeitos de cuidar do estoque |
+| 2026-12-03 | 12:00 | soc-57-desmarca-em-cima-da-hora | Cliente desmarca em cima da hora? |
+| 2026-12-03 | 18:00 | soc-58-barbearia-pequena | Barbearia pequena, agenda organizada |
