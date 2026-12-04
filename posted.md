@@ -56,3 +56,6 @@
 | 2026-12-03 | 08:00 | soc-56-estoque | 3 jeitos de cuidar do estoque |
 | 2026-12-03 | 12:00 | soc-57-desmarca-em-cima-da-hora | Cliente desmarca em cima da hora? |
 | 2026-12-03 | 18:00 | soc-58-barbearia-pequena | Barbearia pequena, agenda organizada |
+| 2026-12-04 | 08:00 | soc-59-mostrar-trabalho | 3 jeitos de mostrar seu trabalho |
+| 2026-12-04 | 12:00 | soc-60-horario-encaixe | Vale ter horario de encaixe? |
+| 2026-12-04 | 18:00 | soc-61-dono-no-controle | Dono no controle da agenda |

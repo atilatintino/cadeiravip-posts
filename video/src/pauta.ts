@@ -547,4 +547,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-59-mostrar-trabalho',
+    template: 'C',
+    props: {
+      title: '3 jeitos de mostrar seu trabalho',
+      tips: ['Poste o antes e depois do corte', 'Peça licença ao cliente para postar', 'Fixe seus melhores cortes no perfil'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-60-horario-encaixe',
+    template: 'D',
+    props: {
+      question: 'Vale ter horário de encaixe?',
+      answer: 'Vale. Deixe um horário livre por dia para imprevistos e cliente de última hora.',
+      detail: 'O que você não for atender, bloqueie na agenda.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-61-dono-no-controle',
+    template: 'A',
+    props: {
+      hook: 'Dono no controle da agenda',
+      cardTitle: 'Agenda da barbearia',
+      rows: [{ text: 'Você bloqueia almoço e folga' }, { text: 'Cliente cancela e você é avisado' }, { text: 'WhatsApp e site, mesma agenda' }],
+      badge: 'Tudo no link da barbearia',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];
