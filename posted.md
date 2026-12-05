@@ -59,3 +59,6 @@
 | 2026-12-04 | 08:00 | soc-59-mostrar-trabalho | 3 jeitos de mostrar seu trabalho |
 | 2026-12-04 | 12:00 | soc-60-horario-encaixe | Vale ter horario de encaixe? |
 | 2026-12-04 | 18:00 | soc-61-dono-no-controle | Dono no controle da agenda |
+| 2026-12-05 | 08:00 | soc-62-ambiente | 3 cuidados com o ambiente |
+| 2026-12-05 | 12:00 | soc-63-desconto-fiel | Vale dar desconto a cliente fiel? |
+| 2026-12-05 | 18:00 | soc-64-agenda-conversando | Cliente agenda conversando no WhatsApp |

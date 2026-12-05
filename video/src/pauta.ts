@@ -577,4 +577,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-62-ambiente',
+    template: 'C',
+    props: {
+      title: '3 cuidados com o ambiente',
+      tips: ['Deixe a bancada sempre organizada', 'Higienize as ferramentas a cada cliente', 'Cuide da espera: cadeira e música boa'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-63-desconto-fiel',
+    template: 'D',
+    props: {
+      question: 'Vale dar desconto a cliente fiel?',
+      answer: 'Pode valer. Defina uma regra simples e igual para todos antes de oferecer.',
+      detail: 'Faça a conta antes de prometer qualquer desconto.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-64-agenda-conversando',
+    template: 'A',
+    props: {
+      hook: 'Cliente agenda conversando no WhatsApp',
+      cardTitle: 'Assistente de IA (opcional)',
+      rows: [{ text: 'Cliente conversa no WhatsApp' }, { text: 'Sugere barbeiro e horário livre' }, { text: 'Só marca depois do "sim"' }],
+      badge: 'Você liga e desliga quando quiser',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];
