@@ -62,3 +62,6 @@
 | 2026-12-05 | 08:00 | soc-62-ambiente | 3 cuidados com o ambiente |
 | 2026-12-05 | 12:00 | soc-63-desconto-fiel | Vale dar desconto a cliente fiel? |
 | 2026-12-05 | 18:00 | soc-64-agenda-conversando | Cliente agenda conversando no WhatsApp |
+| 2026-12-06 | 08:00 | soc-65-equipe-alinhada | 3 habitos para equipe alinhada |
+| 2026-12-06 | 12:00 | soc-66-mensagem-aniversario | Vale mandar parabens ao cliente? |
+| 2026-12-06 | 18:00 | soc-67-teste-sem-cartao | Teste sem cartao, nada se perde |

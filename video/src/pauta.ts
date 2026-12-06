@@ -607,4 +607,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-65-equipe-alinhada',
+    template: 'C',
+    props: {
+      title: '3 hábitos para equipe alinhada',
+      tips: ['Combine as regras de atendimento', 'Divida a agenda de cada barbeiro', 'Converse rápido antes de abrir'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-66-mensagem-aniversario',
+    template: 'D',
+    props: {
+      question: 'Vale mandar parabéns ao cliente?',
+      answer: 'Vale. Uma mensagem simples no aniversário lembra o cliente de você.',
+      detail: 'Seja breve e sincero, sem exagero.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-67-teste-sem-cartao',
+    template: 'A',
+    props: {
+      hook: 'Teste sem cartão, nada se perde',
+      cardTitle: 'Teste grátis',
+      rows: [{ text: '{dias} dias grátis, sem cartão' }, { text: 'Se acabar, nada é apagado' }, { text: 'Ao assinar, tudo volta' }],
+      badge: 'Comece quando quiser',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];
