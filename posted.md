@@ -65,3 +65,6 @@
 | 2026-12-06 | 08:00 | soc-65-equipe-alinhada | 3 habitos para equipe alinhada |
 | 2026-12-06 | 12:00 | soc-66-mensagem-aniversario | Vale mandar parabens ao cliente? |
 | 2026-12-06 | 18:00 | soc-67-teste-sem-cartao | Teste sem cartao, nada se perde |
+| 2026-12-07 | 08:00 | soc-68-evoluir-barbeiro | 3 jeitos de evoluir como barbeiro |
+| 2026-12-07 | 12:00 | soc-69-so-hora-marcada | Posso atender so com hora marcada? |
+| 2026-12-07 | 18:00 | soc-70-nome-e-telefone | Nome e telefone, horario marcado |

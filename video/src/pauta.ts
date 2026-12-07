@@ -637,4 +637,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-68-evoluir-barbeiro',
+    template: 'C',
+    props: {
+      title: '3 jeitos de evoluir como barbeiro',
+      tips: ['Assista a cortes de outros profissionais', 'Treine técnica nova em horário calmo', 'Peça a opinião do cliente sobre o corte'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-69-so-hora-marcada',
+    template: 'D',
+    props: {
+      question: 'Posso atender só com hora marcada?',
+      answer: 'Pode. Hora marcada evita fila e deixa o seu dia mais previsível.',
+      detail: 'Escolha o que combina com a sua barbearia.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-70-nome-e-telefone',
+    template: 'A',
+    props: {
+      hook: 'Nome e telefone, horário marcado',
+      cardTitle: 'Marcar pelo link',
+      rows: [{ text: 'Cliente abre o link da barbearia' }, { text: 'Informa nome e telefone' }, { text: 'Sem baixar app, sem criar conta' }],
+      badge: 'Simples para o cliente',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];
