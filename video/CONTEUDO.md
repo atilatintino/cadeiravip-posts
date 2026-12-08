@@ -42,3 +42,4 @@ Placeholders aceitos em qualquer texto: `{preço}` e `{dias}` (vem de src/config
 ## Publicacao
 Metricool blogId 8136692, rede instagram, `instagramData.type = "REEL"`, fuso America/Sao_Paulo.
 Midia = URL raw do GitHub: https://raw.githubusercontent.com/atilatintino/cadeiravip-posts/main/posts/AAAA-MM-DD/HHMM-slug.mp4
+Capa (thumbnail): o primeiro quadro do video e so fundo azul vazio. Em todo createScheduledPost incluir `videoCoverMilliseconds: 9000` em info (quadro com titulo, cartoes e CTA ja visiveis), para a capa mostrar o conteudo do video.
