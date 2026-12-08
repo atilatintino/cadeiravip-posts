@@ -667,4 +667,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-71-cuidar-ferramentas',
+    template: 'C',
+    props: {
+      title: '3 cuidados com as ferramentas',
+      tips: ['Higienize tudo a cada cliente', 'Deixe as lâminas sempre afiadas', 'Guarde cada item no seu lugar'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-72-combo-servicos',
+    template: 'D',
+    props: {
+      question: 'Vale oferecer combo de serviços?',
+      answer: 'Vale. Juntar corte e barba facilita a escolha do cliente.',
+      detail: 'Deixe o combo claro na hora de marcar.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-73-do-agendamento-ao-lembrete',
+    template: 'A',
+    props: {
+      hook: 'Do agendamento ao lembrete',
+      cardTitle: 'Cliente atendido',
+      rows: [{ text: 'Marca pelo link da barbearia' }, { text: 'Recebe lembrete no WhatsApp' }, { text: 'Confirma, remarca ou cancela' }],
+      badge: 'Tudo na mesma agenda',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];

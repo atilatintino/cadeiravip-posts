@@ -68,3 +68,6 @@
 | 2026-12-07 | 08:00 | soc-68-evoluir-barbeiro | 3 jeitos de evoluir como barbeiro |
 | 2026-12-07 | 12:00 | soc-69-so-hora-marcada | Posso atender so com hora marcada? |
 | 2026-12-07 | 18:00 | soc-70-nome-e-telefone | Nome e telefone, horario marcado |
+| 2026-12-08 | 08:00 | soc-71-cuidar-ferramentas | 3 cuidados com as ferramentas |
+| 2026-12-08 | 12:00 | soc-72-combo-servicos | Vale oferecer combo de servicos? |
+| 2026-12-08 | 18:00 | soc-73-do-agendamento-ao-lembrete | Do agendamento ao lembrete |
