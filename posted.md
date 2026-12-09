@@ -71,3 +71,6 @@
 | 2026-12-08 | 08:00 | soc-71-cuidar-ferramentas | 3 cuidados com as ferramentas |
 | 2026-12-08 | 12:00 | soc-72-combo-servicos | Vale oferecer combo de servicos? |
 | 2026-12-08 | 18:00 | soc-73-do-agendamento-ao-lembrete | Do agendamento ao lembrete |
+| 2026-12-09 | 08:00 | soc-74-agradecer-cliente | 3 jeitos de agradecer o cliente |
+| 2026-12-09 | 12:00 | soc-75-tempo-por-servico | Como definir o tempo de cada servico? |
+| 2026-12-09 | 18:00 | soc-76-marcar-sem-mensagem | Marcar sem mandar mensagem |

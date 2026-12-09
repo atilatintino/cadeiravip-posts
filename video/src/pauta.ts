@@ -697,4 +697,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-74-agradecer-cliente',
+    template: 'C',
+    props: {
+      title: '3 jeitos de agradecer o cliente',
+      tips: ['Agradeça pelo nome ao final', 'Convide para voltar em breve', 'Cuide do último minuto do atendimento'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-75-tempo-por-servico',
+    template: 'D',
+    props: {
+      question: 'Como definir o tempo de cada serviço?',
+      answer: 'Cronometre uns atendimentos e deixe uma folga entre eles.',
+      detail: 'Tempo realista evita atraso na agenda.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-76-marcar-sem-mensagem',
+    template: 'A',
+    props: {
+      hook: 'Marcar sem mandar mensagem',
+      cardTitle: 'Link da barbearia',
+      rows: [{ text: 'Cliente abre o link' }, { text: 'Informa nome e telefone' }, { text: 'Horário marcado na agenda' }],
+      badge: 'Sem baixar app',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];
