@@ -74,3 +74,6 @@
 | 2026-12-09 | 08:00 | soc-74-agradecer-cliente | 3 jeitos de agradecer o cliente |
 | 2026-12-09 | 12:00 | soc-75-tempo-por-servico | Como definir o tempo de cada servico? |
 | 2026-12-09 | 18:00 | soc-76-marcar-sem-mensagem | Marcar sem mandar mensagem |
+| 2026-12-10 | 08:00 | soc-77-cliente-com-pressa | 3 jeitos de atender o cliente com pressa |
+| 2026-12-10 | 12:00 | soc-78-horario-domingo | Vale abrir horarios aos domingos? |
+| 2026-12-10 | 18:00 | soc-79-agenda-pronta | Abra a barbearia com a agenda pronta |

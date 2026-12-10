@@ -727,4 +727,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-77-cliente-com-pressa',
+    template: 'C',
+    props: {
+      title: '3 jeitos de atender o cliente com pressa',
+      tips: ['Pergunte quanto tempo ele tem', 'Sugira o serviço mais rápido', 'Combine já o próximo horário'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-78-horario-domingo',
+    template: 'D',
+    props: {
+      question: 'Vale abrir horários aos domingos?',
+      answer: 'Depende do seu movimento. Teste e veja se a agenda enche.',
+      detail: 'Abra poucos horários no começo.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-79-agenda-pronta',
+    template: 'A',
+    props: {
+      hook: 'Abra a barbearia com a agenda pronta',
+      cardTitle: 'Agenda do dia',
+      rows: [{ text: 'Clientes marcam pelo link' }, { text: 'WhatsApp e site, mesma agenda' }, { text: 'Nunca dois no mesmo horário' }],
+      badge: 'Agenda sempre organizada',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];
