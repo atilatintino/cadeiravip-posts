@@ -757,4 +757,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-80-divulgar-promocao',
+    template: 'C',
+    props: {
+      title: '3 jeitos de divulgar uma promoção',
+      tips: ['Avise nos stories e na bio', 'Diga até quando vale', 'Mostre o resultado do serviço'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-81-pedir-sinal',
+    template: 'D',
+    props: {
+      question: 'Vale pedir sinal para marcar horário?',
+      answer: 'Pode ajudar contra faltas, mas explique a regra antes de cobrar.',
+      detail: 'Regra clara evita atrito com o cliente.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-82-dezembro-cheio',
+    template: 'A',
+    props: {
+      hook: 'Dezembro cheio, agenda sem confusão',
+      cardTitle: 'Agenda do dia',
+      rows: [{ text: 'Clientes marcam pelo link' }, { text: 'Cancelou? Você é avisado' }, { text: 'Nunca dois no mesmo horário' }],
+      badge: 'Sem baixar app',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];

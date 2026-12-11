@@ -77,3 +77,6 @@
 | 2026-12-10 | 08:00 | soc-77-cliente-com-pressa | 3 jeitos de atender o cliente com pressa |
 | 2026-12-10 | 12:00 | soc-78-horario-domingo | Vale abrir horarios aos domingos? |
 | 2026-12-10 | 18:00 | soc-79-agenda-pronta | Abra a barbearia com a agenda pronta |
+| 2026-12-11 | 08:00 | soc-80-divulgar-promocao | 3 jeitos de divulgar uma promocao |
+| 2026-12-11 | 12:00 | soc-81-pedir-sinal | Vale pedir sinal para marcar horario? |
+| 2026-12-11 | 18:00 | soc-82-dezembro-cheio | Dezembro cheio, agenda sem confusao |
