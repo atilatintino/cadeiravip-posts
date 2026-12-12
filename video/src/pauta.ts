@@ -787,4 +787,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-83-controlar-caixa',
+    template: 'C',
+    props: {
+      title: '3 hábitos para controlar o caixa',
+      tips: ['Anote toda entrada e saída', 'Separe o dinheiro da barbearia', 'Revise os gastos toda semana'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-84-resposta-fora-horario',
+    template: 'D',
+    props: {
+      question: 'Vale responder mensagem fora do expediente?',
+      answer: 'Combine um horário de resposta e avise seus clientes.',
+      detail: 'Assim você descansa sem deixar ninguém no vácuo.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-85-mais-tempo-cadeira',
+    template: 'A',
+    props: {
+      hook: 'Menos tempo no celular, mais tempo na cadeira',
+      cardTitle: 'Agenda do dia',
+      rows: [{ text: 'Cliente marca pelo link' }, { text: 'Lembrete pelo WhatsApp' }, { text: 'Cancelou? Você é avisado' }],
+      badge: 'Agenda sempre organizada',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];

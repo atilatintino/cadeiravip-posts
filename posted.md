@@ -80,3 +80,6 @@
 | 2026-12-11 | 08:00 | soc-80-divulgar-promocao | 3 jeitos de divulgar uma promocao |
 | 2026-12-11 | 12:00 | soc-81-pedir-sinal | Vale pedir sinal para marcar horario? |
 | 2026-12-11 | 18:00 | soc-82-dezembro-cheio | Dezembro cheio, agenda sem confusao |
+| 2026-12-12 | 08:00 | soc-83-controlar-caixa | 3 habitos para controlar o caixa |
+| 2026-12-12 | 12:00 | soc-84-resposta-fora-horario | Vale responder mensagem fora do expediente? |
+| 2026-12-12 | 18:00 | soc-85-mais-tempo-cadeira | Menos tempo no celular, mais tempo na cadeira |
