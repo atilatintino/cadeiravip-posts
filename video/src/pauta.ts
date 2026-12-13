@@ -817,4 +817,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-86-metas-do-mes',
+    template: 'C',
+    props: {
+      title: '3 jeitos de planejar as metas do mês',
+      tips: ['Defina uma meta simples', 'Acompanhe toda semana', 'Comemore com a equipe'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-87-perfil-da-barbearia',
+    template: 'D',
+    props: {
+      question: 'Vale ter um perfil só da barbearia?',
+      answer: 'Vale. Separa o pessoal do profissional e deixa o link na bio.',
+      detail: 'Fica fácil o cliente achar e marcar.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-88-folga-sem-mensagem',
+    template: 'A',
+    props: {
+      hook: 'Sua folga sem mensagem de cliente',
+      cardTitle: 'Agenda do dia',
+      rows: [{ text: 'Bloqueie a folga na agenda' }, { text: 'Cliente marca pelo link' }, { text: 'Nunca dois no mesmo horário' }],
+      badge: 'Sem baixar app',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];

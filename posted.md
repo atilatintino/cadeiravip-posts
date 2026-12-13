@@ -83,3 +83,6 @@
 | 2026-12-12 | 08:00 | soc-83-controlar-caixa | 3 habitos para controlar o caixa |
 | 2026-12-12 | 12:00 | soc-84-resposta-fora-horario | Vale responder mensagem fora do expediente? |
 | 2026-12-12 | 18:00 | soc-85-mais-tempo-cadeira | Menos tempo no celular, mais tempo na cadeira |
+| 2026-12-13 | 08:00 | soc-86-metas-do-mes | 3 jeitos de planejar as metas do mes |
+| 2026-12-13 | 12:00 | soc-87-perfil-da-barbearia | Vale ter um perfil so da barbearia? |
+| 2026-12-13 | 18:00 | soc-88-folga-sem-mensagem | Sua folga sem mensagem de cliente |
