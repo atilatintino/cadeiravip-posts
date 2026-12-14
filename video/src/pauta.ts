@@ -847,4 +847,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-89-cliente-indeciso',
+    template: 'C',
+    props: {
+      title: '3 dicas para atender cliente indeciso',
+      tips: ['Pergunte o que ele gosta', 'Mostre fotos de cortes seus', 'Sugira, sem empurrar'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-90-aviso-feriado',
+    template: 'D',
+    props: {
+      question: 'Como avisar o cliente de um feriado?',
+      answer: 'Avise cedo no perfil e bloqueie a folga na agenda.',
+      detail: 'Assim ninguém marca em dia fechado.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-91-voce-corta',
+    template: 'A',
+    props: {
+      hook: 'Você corta, a agenda se organiza',
+      cardTitle: 'Agenda do dia',
+      rows: [{ text: 'Cliente marca pelo link' }, { text: 'Lembrete vai pelo WhatsApp' }, { text: 'Nunca dois no mesmo horário' }],
+      badge: 'Sem baixar app',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];

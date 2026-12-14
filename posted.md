@@ -86,3 +86,6 @@
 | 2026-12-13 | 08:00 | soc-86-metas-do-mes | 3 jeitos de planejar as metas do mes |
 | 2026-12-13 | 12:00 | soc-87-perfil-da-barbearia | Vale ter um perfil so da barbearia? |
 | 2026-12-13 | 18:00 | soc-88-folga-sem-mensagem | Sua folga sem mensagem de cliente |
+| 2026-12-14 | 08:00 | soc-89-cliente-indeciso | 3 dicas para atender cliente indeciso |
+| 2026-12-14 | 12:00 | soc-90-aviso-feriado | Como avisar o cliente de um feriado? |
+| 2026-12-14 | 18:00 | soc-91-voce-corta | Você corta, a agenda se organiza |
