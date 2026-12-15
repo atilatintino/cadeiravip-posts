@@ -89,3 +89,6 @@
 | 2026-12-14 | 08:00 | soc-89-cliente-indeciso | 3 dicas para atender cliente indeciso |
 | 2026-12-14 | 12:00 | soc-90-aviso-feriado | Como avisar o cliente de um feriado? |
 | 2026-12-14 | 18:00 | soc-91-voce-corta | Você corta, a agenda se organiza |
+| 2026-12-15 | 08:00 | soc-92-barbeiro-novo-equipe | 3 dicas para receber barbeiro novo |
+| 2026-12-15 | 12:00 | soc-93-cliente-chegou-cedo | Cliente chegou cedo, e agora? |
+| 2026-12-15 | 18:00 | soc-94-equipe-mesma-agenda | Toda a equipe na mesma agenda |

@@ -877,4 +877,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-92-barbeiro-novo-equipe',
+    template: 'C',
+    props: {
+      title: '3 dicas para receber barbeiro novo',
+      tips: ['Apresente a rotina da casa', 'Combine como tratar o cliente', 'Peça opinião nas primeiras semanas'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-93-cliente-chegou-cedo',
+    template: 'D',
+    props: {
+      question: 'Cliente chegou cedo, e agora?',
+      answer: 'Avise quanto falta para a vez dele e mantenha a agenda no ritmo.',
+      detail: 'Ele espera sabendo o que esperar.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-94-equipe-mesma-agenda',
+    template: 'A',
+    props: {
+      hook: 'Toda a equipe na mesma agenda',
+      cardTitle: 'Agenda do dia',
+      rows: [{ text: 'Barbeiros ilimitados' }, { text: 'Agendamentos ilimitados' }, { text: 'Nunca dois no mesmo horário' }],
+      badge: 'Barbearia inteira',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];
