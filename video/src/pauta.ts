@@ -907,4 +907,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-95-cliente-reclama',
+    template: 'C',
+    props: {
+      title: '3 jeitos de lidar com cliente que reclama',
+      tips: ['Ouça até o fim, sem interromper', 'Reconheça o problema com calma', 'Ofereça uma solução justa'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-96-sorteio-instagram',
+    template: 'D',
+    props: {
+      question: 'Vale fazer sorteio no Instagram?',
+      answer: 'Vale, se o prêmio for da barbearia e a regra for simples.',
+      detail: 'Assim atrai quem realmente quer cortar com você.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-97-comece-o-ano',
+    template: 'A',
+    props: {
+      hook: 'Comece o ano com a agenda pronta',
+      cardTitle: 'Agenda do dia',
+      rows: [{ text: 'Link próprio para a bio' }, { text: 'Cliente marca sem baixar app' }, { text: 'Lembrete pelo WhatsApp' }],
+      badge: 'Sem criar conta',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];

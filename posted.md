@@ -92,3 +92,6 @@
 | 2026-12-15 | 08:00 | soc-92-barbeiro-novo-equipe | 3 dicas para receber barbeiro novo |
 | 2026-12-15 | 12:00 | soc-93-cliente-chegou-cedo | Cliente chegou cedo, e agora? |
 | 2026-12-15 | 18:00 | soc-94-equipe-mesma-agenda | Toda a equipe na mesma agenda |
+| 2026-12-16 | 08:00 | soc-95-cliente-reclama | 3 jeitos de lidar com cliente que reclama |
+| 2026-12-16 | 12:00 | soc-96-sorteio-instagram | Vale fazer sorteio no Instagram? |
+| 2026-12-16 | 18:00 | soc-97-comece-o-ano | Comece o ano com a agenda pronta |
