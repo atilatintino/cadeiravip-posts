@@ -95,3 +95,6 @@
 | 2026-12-16 | 08:00 | soc-95-cliente-reclama | 3 jeitos de lidar com cliente que reclama |
 | 2026-12-16 | 12:00 | soc-96-sorteio-instagram | Vale fazer sorteio no Instagram? |
 | 2026-12-16 | 18:00 | soc-97-comece-o-ano | Comece o ano com a agenda pronta |
+| 2026-12-17 | 08:00 | soc-98-vender-produtos | 3 jeitos de vender produtos na barbearia |
+| 2026-12-17 | 12:00 | soc-99-frequencia-posts | Quantas vezes devo postar por semana? |
+| 2026-12-17 | 18:00 | soc-100-menos-recado | Menos recado, mais corte |

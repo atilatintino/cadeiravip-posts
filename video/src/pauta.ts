@@ -937,4 +937,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-98-vender-produtos',
+    template: 'C',
+    props: {
+      title: '3 jeitos de vender produtos na barbearia',
+      tips: ['Exponha onde o cliente vê', 'Use o que você mesmo recomenda', 'Explique para que serve cada um'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-99-frequencia-posts',
+    template: 'D',
+    props: {
+      question: 'Quantas vezes devo postar por semana?',
+      answer: 'Escolha um ritmo que você consegue manter. Constância vale mais que volume.',
+      detail: 'Perfil ativo passa confiança.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-100-menos-recado',
+    template: 'A',
+    props: {
+      hook: 'Menos recado, mais corte',
+      cardTitle: 'Agenda do dia',
+      rows: [{ text: 'Cliente marca pelo link' }, { text: 'Lembrete vai pelo WhatsApp' }, { text: 'Cancelou? Você é avisado' }],
+      badge: 'Sem baixar app',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];
