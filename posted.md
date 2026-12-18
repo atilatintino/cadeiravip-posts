@@ -98,3 +98,6 @@
 | 2026-12-17 | 08:00 | soc-98-vender-produtos | 3 jeitos de vender produtos na barbearia |
 | 2026-12-17 | 12:00 | soc-99-frequencia-posts | Quantas vezes devo postar por semana? |
 | 2026-12-17 | 18:00 | soc-100-menos-recado | Menos recado, mais corte |
+| 2026-12-18 | 08:00 | soc-101-cansaco-fim-do-dia | 3 jeitos de evitar o cansaço no fim do dia |
+| 2026-12-18 | 12:00 | soc-102-cliente-pede-desconto | Cliente pediu desconto. E agora? |
+| 2026-12-18 | 18:00 | soc-103-folga-fim-de-ano | Folga de fim de ano sem confusão |

@@ -967,4 +967,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-101-cansaco-fim-do-dia',
+    template: 'C',
+    props: {
+      title: '3 jeitos de evitar o cansaço no fim do dia',
+      tips: ['Faça pausas curtas entre clientes', 'Beba água ao longo do dia', 'Alongue ombros e costas'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-102-cliente-pede-desconto',
+    template: 'D',
+    props: {
+      question: 'Cliente pediu desconto. E agora?',
+      answer: 'Explique o valor do serviço com calma e ofereça outra opção.',
+      detail: 'Sem brigar pelo preço, sem perder o cliente.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-103-folga-fim-de-ano',
+    template: 'A',
+    props: {
+      hook: 'Folga de fim de ano sem confusão',
+      cardTitle: 'Agenda do dia',
+      rows: [{ text: 'Bloqueie almoço e folga' }, { text: 'Cliente marca pelo link' }, { text: 'Lembrete pelo WhatsApp' }],
+      badge: 'Em segundos',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];
