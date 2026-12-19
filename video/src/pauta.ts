@@ -997,4 +997,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-104-apresentacao-barbeiro',
+    template: 'C',
+    props: {
+      title: '3 cuidados com a sua apresentação',
+      tips: ['Roupa limpa e confortável', 'Barba e cabelo bem cuidados', 'Capa e avental sempre limpos'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-105-musica-na-barbearia',
+    template: 'D',
+    props: {
+      question: 'Vale ter música na barbearia?',
+      answer: 'Vale, em volume baixo para a conversa fluir. Pergunte o gosto do cliente.',
+      detail: 'O ambiente faz parte do atendimento.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-106-cada-um-no-seu-horario',
+    template: 'A',
+    props: {
+      hook: 'Cada cliente no seu horário',
+      cardTitle: 'Agenda do dia',
+      rows: [{ text: 'Cliente marca pelo link' }, { text: 'Dois no mesmo horário? Não' }, { text: 'WhatsApp e site, mesma agenda' }],
+      badge: 'Sem conflito',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];

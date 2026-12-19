@@ -101,3 +101,6 @@
 | 2026-12-18 | 08:00 | soc-101-cansaco-fim-do-dia | 3 jeitos de evitar o cansaço no fim do dia |
 | 2026-12-18 | 12:00 | soc-102-cliente-pede-desconto | Cliente pediu desconto. E agora? |
 | 2026-12-18 | 18:00 | soc-103-folga-fim-de-ano | Folga de fim de ano sem confusão |
+| 2026-12-19 | 08:00 | soc-104-apresentacao-barbeiro | 3 cuidados com a sua apresentação |
+| 2026-12-19 | 12:00 | soc-105-musica-na-barbearia | Vale ter música na barbearia? |
+| 2026-12-19 | 18:00 | soc-106-cada-um-no-seu-horario | Cada cliente no seu horário |
