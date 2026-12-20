@@ -1027,4 +1027,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-107-atender-crianca',
+    template: 'C',
+    props: {
+      title: '3 dicas para atender criança',
+      tips: ['Explique cada passo com calma', 'Deixe o responsável por perto', 'Mostre o resultado no espelho'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-108-corte-gratis-divulgar',
+    template: 'D',
+    props: {
+      question: 'Vale dar corte grátis para divulgar?',
+      answer: 'Pode valer em ação pontual, com regra clara. Evite virar hábito.',
+      detail: 'Defina antes quem, quando e quantos.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-109-semana-agenda-no-lugar',
+    template: 'A',
+    props: {
+      hook: 'Semana começa com a agenda no lugar',
+      cardTitle: 'Agenda do dia',
+      rows: [{ text: 'Cliente marca pelo link' }, { text: 'Lembrete pelo WhatsApp' }, { text: 'Cliente cancela sozinho' }],
+      badge: 'Agenda em dia',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];

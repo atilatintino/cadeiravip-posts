@@ -104,3 +104,6 @@
 | 2026-12-19 | 08:00 | soc-104-apresentacao-barbeiro | 3 cuidados com a sua apresentação |
 | 2026-12-19 | 12:00 | soc-105-musica-na-barbearia | Vale ter música na barbearia? |
 | 2026-12-19 | 18:00 | soc-106-cada-um-no-seu-horario | Cada cliente no seu horário |
+| 2026-12-20 | 08:00 | soc-107-atender-crianca | 3 dicas para atender criança |
+| 2026-12-20 | 12:00 | soc-108-corte-gratis-divulgar | Vale dar corte grátis para divulgar? |
+| 2026-12-20 | 18:00 | soc-109-semana-agenda-no-lugar | Semana começa com a agenda no lugar |
