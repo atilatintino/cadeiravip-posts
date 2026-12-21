@@ -1057,4 +1057,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-110-cliente-de-barba',
+    template: 'C',
+    props: {
+      title: '3 dicas para atender cliente de barba',
+      tips: ['Pergunte o estilo antes de começar', 'Alinhe o desenho com calma', 'Finalize com toalha quente'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-111-enquete-stories',
+    template: 'D',
+    props: {
+      question: 'Vale fazer enquete nos stories?',
+      answer: 'Vale. Pergunte estilos ou horários preferidos e use as respostas.',
+      detail: 'O cliente se sente ouvido.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-112-natal-agenda-controle',
+    template: 'A',
+    props: {
+      hook: 'Natal chegando, agenda sob controle',
+      cardTitle: 'Agenda do dia',
+      rows: [{ text: 'Cliente marca pelo link' }, { text: 'Bloqueie folga em segundos' }, { text: 'Cliente cancela, você é avisado' }],
+      badge: 'Agenda em dia',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];

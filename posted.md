@@ -107,3 +107,6 @@
 | 2026-12-20 | 08:00 | soc-107-atender-crianca | 3 dicas para atender criança |
 | 2026-12-20 | 12:00 | soc-108-corte-gratis-divulgar | Vale dar corte grátis para divulgar? |
 | 2026-12-20 | 18:00 | soc-109-semana-agenda-no-lugar | Semana começa com a agenda no lugar |
+| 2026-12-21 | 08:00 | soc-110-cliente-de-barba | 3 dicas para atender cliente de barba |
+| 2026-12-21 | 12:00 | soc-111-enquete-stories | Vale fazer enquete nos stories? |
+| 2026-12-21 | 18:00 | soc-112-natal-agenda-controle | Natal chegando, agenda sob controle |
