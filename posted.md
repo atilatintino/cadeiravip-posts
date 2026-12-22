@@ -110,3 +110,6 @@
 | 2026-12-21 | 08:00 | soc-110-cliente-de-barba | 3 dicas para atender cliente de barba |
 | 2026-12-21 | 12:00 | soc-111-enquete-stories | Vale fazer enquete nos stories? |
 | 2026-12-21 | 18:00 | soc-112-natal-agenda-controle | Natal chegando, agenda sob controle |
+| 2026-12-22 | 08:00 | soc-113-cabelo-cacheado | 3 dicas para atender cabelo cacheado |
+| 2026-12-22 | 12:00 | soc-114-cardapio-servicos | Vale ter um cardápio de serviços? |
+| 2026-12-22 | 18:00 | soc-115-barbeiro-solo | Atende sozinho? A agenda ajuda |

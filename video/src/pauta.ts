@@ -1087,4 +1087,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-113-cabelo-cacheado',
+    template: 'C',
+    props: {
+      title: '3 dicas para atender cabelo cacheado',
+      tips: ['Converse antes sobre o resultado', 'Respeite o formato natural do fio', 'Ensine a manter o corte em casa'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-114-cardapio-servicos',
+    template: 'D',
+    props: {
+      question: 'Vale ter um cardápio de serviços?',
+      answer: 'Vale. O cliente já sabe o que você oferece e chega com menos dúvida.',
+      detail: 'Mantenha simples e atualizado.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-115-barbeiro-solo',
+    template: 'A',
+    props: {
+      hook: 'Atende sozinho? A agenda ajuda',
+      cardTitle: 'Agenda do dia',
+      rows: [{ text: 'Cliente marca pelo link' }, { text: 'Bloqueie almoço e folga' }, { text: 'Lembrete pelo WhatsApp' }],
+      badge: 'Agenda em dia',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];
