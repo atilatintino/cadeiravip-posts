@@ -1117,4 +1117,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-116-so-aparar',
+    template: 'C',
+    props: {
+      title: '3 dicas para cliente que só quer aparar',
+      tips: ['Pergunte quanto pode sair', 'Mostre o tamanho antes de cortar', 'Confirme o resultado no espelho'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-117-cartao-de-visita',
+    template: 'D',
+    props: {
+      question: 'Vale ter cartão de visita?',
+      answer: 'Vale. Ajuda o cliente a lembrar de você e a indicar a barbearia.',
+      detail: 'Coloque nele o link da sua bio.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-118-natal-sem-duplicidade',
+    template: 'A',
+    props: {
+      hook: 'Véspera de Natal, sem horário duplicado',
+      cardTitle: 'Agenda do dia',
+      rows: [{ text: 'Sem dois clientes no mesmo horário' }, { text: 'WhatsApp e site, mesma agenda' }, { text: 'Bloqueie folga em segundos' }],
+      badge: 'Agenda em dia',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];

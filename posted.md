@@ -113,3 +113,6 @@
 | 2026-12-22 | 08:00 | soc-113-cabelo-cacheado | 3 dicas para atender cabelo cacheado |
 | 2026-12-22 | 12:00 | soc-114-cardapio-servicos | Vale ter um cardápio de serviços? |
 | 2026-12-22 | 18:00 | soc-115-barbeiro-solo | Atende sozinho? A agenda ajuda |
+| 2026-12-23 | 08:00 | soc-116-so-aparar | 3 dicas para cliente que só quer aparar |
+| 2026-12-23 | 12:00 | soc-117-cartao-de-visita | Vale ter cartão de visita? |
+| 2026-12-23 | 18:00 | soc-118-natal-sem-duplicidade | Véspera de Natal, sem horário duplicado |
