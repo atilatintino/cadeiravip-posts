@@ -116,3 +116,6 @@
 | 2026-12-23 | 08:00 | soc-116-so-aparar | 3 dicas para cliente que só quer aparar |
 | 2026-12-23 | 12:00 | soc-117-cartao-de-visita | Vale ter cartão de visita? |
 | 2026-12-23 | 18:00 | soc-118-natal-sem-duplicidade | Véspera de Natal, sem horário duplicado |
+| 2026-12-24 | 08:00 | soc-119-pai-e-filho | 3 dicas para atender pai e filho |
+| 2026-12-24 | 12:00 | soc-120-mensagem-natal | Vale mandar feliz Natal aos clientes? |
+| 2026-12-24 | 18:00 | soc-121-folga-sem-furo | Folga sem furo na agenda |

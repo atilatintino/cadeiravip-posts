@@ -1147,4 +1147,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-119-pai-e-filho',
+    template: 'C',
+    props: {
+      title: '3 dicas para atender pai e filho',
+      tips: ['Combine os dois horários seguidos', 'Pergunte o corte de cada um', 'Ofereça o próximo horário no fim'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-120-mensagem-natal',
+    template: 'D',
+    props: {
+      question: 'Vale mandar feliz Natal aos clientes?',
+      answer: 'Vale. Uma mensagem simples mostra cuidado e o cliente lembra de você.',
+      detail: 'Curta e sem pedir nada em troca.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-121-folga-sem-furo',
+    template: 'A',
+    props: {
+      hook: 'Folga sem furo na agenda',
+      cardTitle: 'Agenda do dia',
+      rows: [{ text: 'Bloqueie folga em segundos' }, { text: 'Sem dois clientes no mesmo horário' }, { text: 'Cliente cancela sozinho pelo link' }],
+      badge: 'Agenda em dia',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];
