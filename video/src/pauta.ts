@@ -1177,4 +1177,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-122-postura-trabalho',
+    template: 'C',
+    props: {
+      title: '3 cuidados com a sua postura',
+      tips: ['Ajuste a altura da cadeira', 'Faça pausas curtas entre clientes', 'Alongue os ombros no fim do dia'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-123-responder-comentarios',
+    template: 'D',
+    props: {
+      question: 'Vale responder comentários no Instagram?',
+      answer: 'Vale. Responder mostra que a barbearia é presente e cuida do cliente.',
+      detail: 'Agradeça e convide para marcar pelo link.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-124-feche-o-ano',
+    template: 'A',
+    props: {
+      hook: 'Feche o ano com a agenda organizada',
+      cardTitle: 'Agenda do dia',
+      rows: [{ text: 'Cliente marca pelo link da barbearia' }, { text: 'Lembrete do horário pelo WhatsApp' }, { text: 'Cancelou? O dono é avisado' }],
+      badge: 'Agenda em dia',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];

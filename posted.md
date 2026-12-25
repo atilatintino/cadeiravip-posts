@@ -119,3 +119,6 @@
 | 2026-12-24 | 08:00 | soc-119-pai-e-filho | 3 dicas para atender pai e filho |
 | 2026-12-24 | 12:00 | soc-120-mensagem-natal | Vale mandar feliz Natal aos clientes? |
 | 2026-12-24 | 18:00 | soc-121-folga-sem-furo | Folga sem furo na agenda |
+| 2026-12-25 | 08:00 | soc-122-postura-trabalho | 3 cuidados com a sua postura |
+| 2026-12-25 | 12:00 | soc-123-responder-comentarios | Vale responder comentários no Instagram? |
+| 2026-12-25 | 18:00 | soc-124-feche-o-ano | Feche o ano com a agenda organizada |
