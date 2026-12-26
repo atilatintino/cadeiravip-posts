@@ -122,3 +122,6 @@
 | 2026-12-25 | 08:00 | soc-122-postura-trabalho | 3 cuidados com a sua postura |
 | 2026-12-25 | 12:00 | soc-123-responder-comentarios | Vale responder comentários no Instagram? |
 | 2026-12-25 | 18:00 | soc-124-feche-o-ano | Feche o ano com a agenda organizada |
+| 2026-12-26 | 08:00 | soc-125-bancada-organizada | 3 jeitos de organizar a bancada |
+| 2026-12-26 | 12:00 | soc-126-agua-cafe | Vale oferecer água ou café ao cliente? |
+| 2026-12-26 | 18:00 | soc-127-virada-sem-esquecer | Virada do ano sem horário esquecido |

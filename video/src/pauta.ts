@@ -1207,4 +1207,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-125-bancada-organizada',
+    template: 'C',
+    props: {
+      title: '3 jeitos de organizar a bancada',
+      tips: ['Deixe à mão só o que vai usar', 'Guarde cada ferramenta no seu lugar', 'Limpe a bancada entre clientes'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-126-agua-cafe',
+    template: 'D',
+    props: {
+      question: 'Vale oferecer água ou café ao cliente?',
+      answer: 'Vale. Um gesto simples deixa a espera mais agradável e o cliente percebe.',
+      detail: 'Pequeno cuidado, boa lembrança.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-127-virada-sem-esquecer',
+    template: 'A',
+    props: {
+      hook: 'Virada do ano sem horário esquecido',
+      cardTitle: 'Agenda do dia',
+      rows: [{ text: 'Cliente marca pelo link da barbearia' }, { text: 'Lembrete do horário pelo WhatsApp' }, { text: 'Todos os horários numa só agenda' }],
+      badge: 'Agenda em dia',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];
