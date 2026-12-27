@@ -1237,4 +1237,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-128-conversa-no-corte',
+    template: 'C',
+    props: {
+      title: '3 dicas para conversar durante o corte',
+      tips: ['Pergunte como ele quer o corte', 'Respeite quem prefere silêncio', 'Evite assuntos que geram discussão'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-129-uniforme',
+    template: 'D',
+    props: {
+      question: 'Vale ter uniforme na barbearia?',
+      answer: 'Vale. Um visual padronizado passa profissionalismo e deixa a equipe alinhada.',
+      detail: 'Escolha algo confortável para o dia todo.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-130-endereco-na-bio',
+    template: 'A',
+    props: {
+      hook: 'Seu endereço próprio na bio do Instagram',
+      cardTitle: 'Agenda do dia',
+      rows: [{ text: 'Link próprio da sua barbearia' }, { text: 'Cliente informa nome e telefone' }, { text: 'Sem dois clientes no mesmo horário' }],
+      badge: 'Agenda em dia',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];

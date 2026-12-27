@@ -125,3 +125,6 @@
 | 2026-12-26 | 08:00 | soc-125-bancada-organizada | 3 jeitos de organizar a bancada |
 | 2026-12-26 | 12:00 | soc-126-agua-cafe | Vale oferecer água ou café ao cliente? |
 | 2026-12-26 | 18:00 | soc-127-virada-sem-esquecer | Virada do ano sem horário esquecido |
+| 2026-12-27 | 08:00 | soc-128-conversa-no-corte | 3 dicas para conversar durante o corte |
+| 2026-12-27 | 12:00 | soc-129-uniforme | Vale ter uniforme na barbearia? |
+| 2026-12-27 | 18:00 | soc-130-endereco-na-bio | Seu endereço próprio na bio do Instagram |
