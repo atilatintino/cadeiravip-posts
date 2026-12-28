@@ -128,3 +128,6 @@
 | 2026-12-27 | 08:00 | soc-128-conversa-no-corte | 3 dicas para conversar durante o corte |
 | 2026-12-27 | 12:00 | soc-129-uniforme | Vale ter uniforme na barbearia? |
 | 2026-12-27 | 18:00 | soc-130-endereco-na-bio | Seu endereço próprio na bio do Instagram |
+| 2026-12-28 | 08:00 | soc-131-cliente-idoso | 3 dicas para atender cliente idoso |
+| 2026-12-28 | 12:00 | soc-132-iluminacao | Vale cuidar da iluminação da barbearia? |
+| 2026-12-28 | 18:00 | soc-133-barbearia-nova | Barbearia nova, agenda organizada desde o dia um |

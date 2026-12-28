@@ -1267,4 +1267,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-131-cliente-idoso',
+    template: 'C',
+    props: {
+      title: '3 dicas para atender cliente idoso',
+      tips: ['Fale com calma e sem pressa', 'Pergunte se o conforto está bom', 'Ajude a sentar e levantar da cadeira'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-132-iluminacao',
+    template: 'D',
+    props: {
+      question: 'Vale cuidar da iluminação da barbearia?',
+      answer: 'Vale. Boa luz ajuda no acabamento do corte e deixa o ambiente mais agradável.',
+      detail: 'Luz boa também ajuda nas fotos do seu trabalho.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-133-barbearia-nova',
+    template: 'A',
+    props: {
+      hook: 'Barbearia nova, agenda organizada desde o dia um',
+      cardTitle: 'Agenda do dia',
+      rows: [{ text: 'Link próprio da sua barbearia' }, { text: 'Teste de {dias} dias, sem cartão' }, { text: 'Barbeiros e agendamentos ilimitados' }],
+      badge: 'Agenda em dia',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];
