@@ -131,3 +131,6 @@
 | 2026-12-28 | 08:00 | soc-131-cliente-idoso | 3 dicas para atender cliente idoso |
 | 2026-12-28 | 12:00 | soc-132-iluminacao | Vale cuidar da iluminação da barbearia? |
 | 2026-12-28 | 18:00 | soc-133-barbearia-nova | Barbearia nova, agenda organizada desde o dia um |
+| 2026-12-29 | 08:00 | soc-134-cliente-timido | 3 dicas para atender cliente tímido |
+| 2026-12-29 | 12:00 | soc-135-parceria-bairro | Vale fazer parceria com comércio do bairro? |
+| 2026-12-29 | 18:00 | soc-136-promocao-sem-choque | Dia de promoção, horários sem choque |

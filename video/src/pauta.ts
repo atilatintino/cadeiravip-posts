@@ -1297,4 +1297,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-134-cliente-timido',
+    template: 'C',
+    props: {
+      title: '3 dicas para atender cliente tímido',
+      tips: ['Cumprimente com um sorriso simples', 'Pergunte só o necessário sobre o corte', 'Deixe a conversa seguir o ritmo dele'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-135-parceria-bairro',
+    template: 'D',
+    props: {
+      question: 'Vale fazer parceria com comércio do bairro?',
+      answer: 'Vale. Uma parceria simples divulga os dois negócios e aproxima gente da região.',
+      detail: 'Combine algo justo para os dois lados.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-136-promocao-sem-choque',
+    template: 'A',
+    props: {
+      hook: 'Dia de promoção, horários sem choque',
+      cardTitle: 'Agenda do dia',
+      rows: [{ text: 'Cliente marca pelo link da barbearia' }, { text: 'Sem dois clientes no mesmo horário' }, { text: 'Lembrete do horário pelo WhatsApp' }],
+      badge: 'Agenda em dia',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];
