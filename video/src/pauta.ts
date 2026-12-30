@@ -1327,4 +1327,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-137-cabelo-longo',
+    template: 'C',
+    props: {
+      title: '3 dicas para atender cabelo longo',
+      tips: ['Confirme o quanto ele quer tirar', 'Penteie com calma antes de cortar', 'Mostre o resultado por todos os ângulos'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-138-wifi-cliente',
+    template: 'D',
+    props: {
+      question: 'Vale ter Wi-Fi para o cliente?',
+      answer: 'Vale. Com internet livre, a espera passa mais leve e o cliente fica à vontade.',
+      detail: 'Deixe a senha à vista, em um cantinho visível.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-139-agenda-2027',
+    template: 'A',
+    props: {
+      hook: 'Comece 2027 com a agenda online',
+      cardTitle: 'Agenda do dia',
+      rows: [{ text: 'Cliente marca pelo link, sem app' }, { text: 'Teste de {dias} dias, sem cartão' }, { text: 'Lembrete do horário pelo WhatsApp' }],
+      badge: 'Agenda em dia',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];

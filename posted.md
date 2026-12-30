@@ -134,3 +134,6 @@
 | 2026-12-29 | 08:00 | soc-134-cliente-timido | 3 dicas para atender cliente tímido |
 | 2026-12-29 | 12:00 | soc-135-parceria-bairro | Vale fazer parceria com comércio do bairro? |
 | 2026-12-29 | 18:00 | soc-136-promocao-sem-choque | Dia de promoção, horários sem choque |
+| 2026-12-30 | 08:00 | soc-137-cabelo-longo | 3 dicas para atender cabelo longo |
+| 2026-12-30 | 12:00 | soc-138-wifi-cliente | Vale ter Wi-Fi para o cliente? |
+| 2026-12-30 | 18:00 | soc-139-agenda-2027 | Comece 2027 com a agenda online |
