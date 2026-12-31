@@ -1357,4 +1357,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-140-foto-referencia',
+    template: 'C',
+    props: {
+      title: '3 dicas para cliente com foto de referência',
+      tips: ['Olhe a foto e confirme o que ele gostou', 'Explique o que cabe no cabelo dele', 'Combine o resultado antes de começar'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-141-balanco-do-ano',
+    template: 'D',
+    props: {
+      question: 'Vale fazer um balanço do ano?',
+      answer: 'Vale. Veja o que funcionou, o que cansou e escolha uma meta simples para o ano novo.',
+      detail: 'Anote em um papel e deixe à vista.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-142-ano-novo-sem-bagunca',
+    template: 'A',
+    props: {
+      hook: 'Ano novo, agenda sem bagunça',
+      cardTitle: 'Agenda do dia',
+      rows: [{ text: 'Cliente marca pelo link da barbearia' }, { text: 'Cliente cancela sozinho pelo link' }, { text: 'Você bloqueia almoço e folga' }],
+      badge: 'Agenda em dia',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];

@@ -137,3 +137,6 @@
 | 2026-12-30 | 08:00 | soc-137-cabelo-longo | 3 dicas para atender cabelo longo |
 | 2026-12-30 | 12:00 | soc-138-wifi-cliente | Vale ter Wi-Fi para o cliente? |
 | 2026-12-30 | 18:00 | soc-139-agenda-2027 | Comece 2027 com a agenda online |
+| 2026-12-31 | 08:00 | soc-140-foto-referencia | 3 dicas para cliente com foto de referência |
+| 2026-12-31 | 12:00 | soc-141-balanco-do-ano | Vale fazer um balanço do ano? |
+| 2026-12-31 | 18:00 | soc-142-ano-novo-sem-bagunca | Ano novo, agenda sem bagunça |
