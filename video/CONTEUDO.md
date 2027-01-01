@@ -2,10 +2,11 @@
 
 Publico: donos de barbearia. Tom: simples, direto, pt-BR informal. Visual: identidade azul do CadeiraVip (ja nos templates).
 
-## Rotina diaria (3 Reels, horarios de Sao Paulo)
-- 08:00 Dica rapida (template C): 3 dicas curtas de gestao de barbearia.
-- 12:00 Pergunta e resposta (template D): duvida comum de dono de barbearia; resposta util.
-- 18:00 Produto (template A dor/solucao ou B demonstracao).
+## Rotina diaria (1 Reel por dia, 18:00 de Sao Paulo)
+Um template por dia, em rodizio, seguindo o ultimo registrado em `posted.md`: C -> D -> A ou B -> C ...
+- C Dica rapida: 3 dicas curtas de gestao de barbearia.
+- D Pergunta e resposta: duvida comum de dono de barbearia; resposta util.
+- A dor/solucao ou B demonstracao: produto.
 Alternar os temas; nunca repetir `id`, titulo ou assunto ja listado em `posted.md`.
 
 ## Templates (src/pauta.ts, `Entry`)
@@ -42,4 +43,4 @@ Placeholders aceitos em qualquer texto: `{preço}` e `{dias}` (vem de src/config
 ## Publicacao
 Metricool blogId 8136692, rede instagram, `instagramData.type = "REEL"`, fuso America/Sao_Paulo.
 Midia = URL raw do GitHub: https://raw.githubusercontent.com/atilatintino/cadeiravip-posts/main/posts/AAAA-MM-DD/HHMM-slug.mp4
-Capa (thumbnail): o primeiro quadro do video e so fundo azul vazio. Em todo createScheduledPost incluir `videoCoverMilliseconds: 9000` em info (quadro com titulo, cartoes e CTA ja visiveis), para a capa mostrar o conteudo do video.
+Capa (thumbnail): o primeiro quadro do video ja e a arte completa (feito em src/Root.tsx). Em todo createScheduledPost incluir `videoCoverMilliseconds: 0` em info.

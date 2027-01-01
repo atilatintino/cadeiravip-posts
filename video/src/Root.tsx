@@ -1,4 +1,5 @@
-import { Composition } from 'remotion';
+import type { ComponentType } from 'react';
+import { Composition, Freeze, useCurrentFrame } from 'remotion';
 import { pauta } from './pauta';
 import { Demonstracao, DEMONSTRACAO_DURATION } from './social/Demonstracao';
 import { DicaRapida, DICA_DURATION } from './social/DicaRapida';
@@ -15,6 +16,18 @@ const templates = {
   D: { component: PerguntaResposta, duration: PERGUNTA_DURATION },
 } as const;
 
+// O quadro 0 é o vídeo já montado (1 s antes do fim, antes do fade): o Instagram usa o começo do vídeo na grade.
+const withCover = (Template: ComponentType<any>, duration: number) => (props: any) =>
+  useCurrentFrame() === 0 ? (
+    <Freeze frame={duration - 30}>
+      <Template {...props} />
+    </Freeze>
+  ) : (
+    <Template {...props} />
+  );
+
+const covered = Object.fromEntries(Object.entries(templates).map(([k, t]) => [k, withCover(t.component as ComponentType<any>, t.duration)]));
+
 export const Root = () => (
   <>
     <Composition id="WhatsappIA" component={WhatsappIA} durationInFrames={DURATION} fps={30} width={960} height={600} />
@@ -26,8 +39,7 @@ export const Root = () => (
         <Composition
           key={e.id}
           id={e.id}
-          // eslint-disable-next-line @typescript-eslint/no-explicit-any
-          component={t.component as any}
+          component={covered[e.template]}
           durationInFrames={t.duration}
           fps={30}
           width={1080}
