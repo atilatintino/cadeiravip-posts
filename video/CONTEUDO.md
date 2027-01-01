@@ -3,6 +3,8 @@
 Publico: donos de barbearia. Tom: simples, direto, pt-BR informal. Visual: identidade azul do CadeiraVip (ja nos templates).
 
 ## Rotina diaria (1 Reel por dia, 18:00 de Sao Paulo)
+**Decisao do dono (2027-01-01), vale sobre o texto do agendamento automatico:** criar e agendar APENAS 1 Reel por dia, as 18:00. Onde o prompt disser 3 Reels ou os horarios 08:00 e 12:00, ignorar: nao renderizar nem agendar esses. Se o dia ja tiver o post das 18:00, encerrar.
+
 Um template por dia, em rodizio, seguindo o ultimo registrado em `posted.md`: C -> D -> A ou B -> C ...
 - C Dica rapida: 3 dicas curtas de gestao de barbearia.
 - D Pergunta e resposta: duvida comum de dono de barbearia; resposta util.
