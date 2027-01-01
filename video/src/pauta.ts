@@ -1387,4 +1387,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-143-mudar-visual',
+    template: 'C',
+    props: {
+      title: '3 dicas para cliente que quer mudar o visual',
+      tips: ['Pergunte o que ele quer mudar', 'Explique o que combina com o rosto', 'Sugira mudar aos poucos se ele hesitar'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-144-dia-calmo',
+    template: 'D',
+    props: {
+      question: 'Vale reservar um dia calmo na semana?',
+      answer: 'Vale. Um dia com menos clientes dá tempo de organizar, descansar e estudar novas técnicas.',
+      detail: 'Escolha o dia mais fraco e bloqueie na agenda.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-145-primeiro-dia-sem-choque',
+    template: 'A',
+    props: {
+      hook: 'Primeiro dia do ano, horário sem choque',
+      cardTitle: 'Agenda do dia',
+      rows: [{ text: 'Cliente marca pelo link da barbearia' }, { text: 'Dois clientes no mesmo horário? Não' }, { text: 'Lembrete do horário pelo WhatsApp' }],
+      badge: 'Agenda em dia',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];

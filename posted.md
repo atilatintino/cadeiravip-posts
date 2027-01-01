@@ -140,3 +140,6 @@
 | 2026-12-31 | 08:00 | soc-140-foto-referencia | 3 dicas para cliente com foto de referência |
 | 2026-12-31 | 12:00 | soc-141-balanco-do-ano | Vale fazer um balanço do ano? |
 | 2026-12-31 | 18:00 | soc-142-ano-novo-sem-bagunca | Ano novo, agenda sem bagunça |
+| 2027-01-01 | 08:00 | soc-143-mudar-visual | 3 dicas para cliente que quer mudar o visual |
+| 2027-01-01 | 12:00 | soc-144-dia-calmo | Vale reservar um dia calmo na semana? |
+| 2027-01-01 | 18:00 | soc-145-primeiro-dia-sem-choque | Primeiro dia do ano, horário sem choque |
