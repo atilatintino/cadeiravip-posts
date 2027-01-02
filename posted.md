@@ -143,3 +143,6 @@
 | 2027-01-01 | 08:00 | soc-143-mudar-visual | 3 dicas para cliente que quer mudar o visual |
 | 2027-01-01 | 12:00 | soc-144-dia-calmo | Vale reservar um dia calmo na semana? |
 | 2027-01-01 | 18:00 | soc-145-primeiro-dia-sem-choque | Primeiro dia do ano, horário sem choque |
+| 2027-01-02 | 08:00 | soc-146-dia-de-chuva | 3 dicas para o dia de chuva |
+| 2027-01-02 | 12:00 | soc-147-formas-pagamento | Vale aceitar várias formas de pagamento? |
+| 2027-01-02 | 18:00 | soc-148-link-trabalha-por-voce | Seu link na bio trabalha por você |

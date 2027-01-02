@@ -1417,4 +1417,34 @@ export const pauta: Entry[] = [
       cta: '{dias} dias grátis · Link na bio',
     },
   },
+  {
+    id: 'soc-146-dia-de-chuva',
+    template: 'C',
+    props: {
+      title: '3 dicas para o dia de chuva',
+      tips: ['Confirme o horário com cada cliente', 'Use o tempo livre para organizar', 'Divulgue os horários vagos do dia'],
+      cta: 'Siga para mais dicas',
+    },
+  },
+  {
+    id: 'soc-147-formas-pagamento',
+    template: 'D',
+    props: {
+      question: 'Vale aceitar várias formas de pagamento?',
+      answer: 'Vale. Quanto mais formas de pagar, menos cliente sai sem fechar o atendimento.',
+      detail: 'Avise as opções na bio e no balcão.',
+      cta: 'Link na bio',
+    },
+  },
+  {
+    id: 'soc-148-link-trabalha-por-voce',
+    template: 'A',
+    props: {
+      hook: 'Seu link na bio trabalha por você',
+      cardTitle: 'Agenda do dia',
+      rows: [{ text: 'Cliente marca sem baixar app' }, { text: 'Informa só nome e telefone' }, { text: 'Cancelou? Você é avisado' }],
+      badge: 'Agenda em dia',
+      cta: '{dias} dias grátis · Link na bio',
+    },
+  },
 ];
